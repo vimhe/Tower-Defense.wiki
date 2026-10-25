@@ -186,3 +186,5 @@ After editing configuration:
 
 The inventory and counts in this guide describe the workspace snapshot on 2026-10-24 after the dead-code cleanup and the content move; update them after adding or removing project assets or source files.
 
+[Yotube](https://youtu.be/10m2B0TcDZc)
+
