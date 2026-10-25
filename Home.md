@@ -23,8 +23,6 @@ All content now lives under `Content/TowerDefense/` (matching the `/Game/TowerDe
 
 The level is `Content/TowerDefense/Maps/L_TowerDefense.umap`. It is the only level in the project, and both `EditorStartupMap` and `GameDefaultMap` point at `/Game/TowerDefense/Maps/L_TowerDefense`.
 
-There is no `Content/Data` folder any more: every DataTable (`DT_Tower`, `DT_Enemy`, `DT_EnemyWave`, `DT_Wave`, `DT_Card`, `DT_Relic`) has been removed. The `Content/Assets` source images and the widget-creation note are also gone.
-
 ### `.uasset` packages by folder
 
 | Folder | Packages | Main contents |
